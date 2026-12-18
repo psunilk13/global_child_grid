@@ -242,3 +242,8 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+# BEGIN GCG 1575
+_gcg_previous = globals().get("app_include_js") or []
+app_include_js = ([_gcg_previous] if isinstance(_gcg_previous, str) else list(_gcg_previous)) + ["/assets/global_child_grid/js/gcg1575_r5.js"]
+# END GCG 1575

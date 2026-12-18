@@ -5,3 +5,11 @@
 tags
 node_modules
 __pycache__
+# Global Child Grid backup files
+global_child_grid/.gcg_previous_asset
+global_child_grid/hooks.py.bak
+
+# Previous JavaScript revisions
+global_child_grid/public/js/gcg1575.js
+global_child_grid/public/js/gcg1575_r2.js
+global_child_grid/public/js/gcg1575_r4.js
